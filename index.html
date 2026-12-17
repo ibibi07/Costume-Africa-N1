@@ -1,4 +1,31 @@
-<!DOCTYPE html>
+<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CUSTOM AFRICA N°1</title><style>
+body{margin:0;background:#000;color:#fff;font-family:Arial;text-align:center}
+h1,h2{color:gold}.logo{width:200px;border-radius:50%;margin-top:16px}
+.btn{display:block;background:gold;color:#000;padding:15px;margin:10px;border-radius:14px;font-size:19px;font-weight:bold}
+.card{background:#1a1a1a;margin:12px;padding:16px;border-radius:16px;border:1px solid gold}
+img.modele{width:92%;border-radius:16px;margin:8px;border:2px solid gold}
+</style></head><body>
+<img class="logo" src="IMG-20261217-WA0041.jpg">
+<h1>CUSTOM AFRICA N°1</h1><p>Le Bazin, notre passion !<br>Propriétaire : KONATÉ IBRAHIM - Bouaké</p>
+<div class="card"><h2>👑 7 Modèles Gratuits</h2><div id="galerie">Chargement...</div></div>
+<div class="card"><h2>🔒 Modèles Premium</h2>
+<div class="btn">500 FCFA = 10 modèles</div>
+<div class="btn">1 000 FCFA = 30 modèles</div>
+<div class="btn">2 000 FCFA = 80 modèles</div>
+<div class="btn">3 000 FCFA = 150 modèles</div>
+<div class="btn">5 000 FCFA = 1 000 modèles</div>
+<p>Cliquez sur un prix pour payer et débloquer directement.</p></div>
+<div class="card"><h2>📜 Règles</h2><p>Payez, l'application débloque tout seul.<br>Service client seulement en cas de problème.</p></div>
+<script>
+fetch("https://api.github.com/repos/ibibi07/Costume-Africa-N1/contents/")
+.then(r=>r.json()).then(f=>{
+let imgs=f.filter(x=>/\.(jpg|jpeg|png)$/i.test(x.name)&&!x.name.includes("WA0041"));
+document.getElementById("galerie").innerHTML=
+imgs.slice(0,7).map(x=>'<img class="modele" src="'+x.name+'">').join("");
+});
+</script></body></html><!DOCTYPE html>
 <html lang="fr"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CUSTOM AFRICA N°1</title>
